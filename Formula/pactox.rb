@@ -1,26 +1,26 @@
 class Pactox < Formula
   desc "All-in-one Rust auditor for MCP contracts, schema compatibility, token budgets, and security"
   homepage "https://jrsimog.github.io/pactox/"
-  version "0.3.0"
+  version "0.3.2"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/jrsimog/pactox/releases/download/v#{version}/pactox-aarch64-apple-darwin.tar.gz"
-      sha256 "24c8830e319424325c63c1038cb31621df6e13915bdbf050e0137d61db1e260e"
+      sha256 "a4c957081017b13406aea35678438ab4a904de55dcc4e76943a605b8bef52579"
     else
       url "https://github.com/jrsimog/pactox/releases/download/v#{version}/pactox-x86_64-apple-darwin.tar.gz"
-      sha256 "a2bc181d7ca1eb6fccd131d8d6682979be21ea623dea2a8b039f221252de6bbe"
+      sha256 "f5ff8d0a231bb878ea9c3681313cd1b5168ce7a0e32ee53149fd0b1c16bdba58"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/jrsimog/pactox/releases/download/v#{version}/pactox-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "daa56407905c94f6df4862fb91fbb404b58b0726984f4a23c6a5d568a6075ecf"
+      sha256 "723b720a045a860c1ef209b09c946b8d4488efd496e280958b89c5d3d96c5c8e"
     else
       url "https://github.com/jrsimog/pactox/releases/download/v#{version}/pactox-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "c692cbc99ae147b2e3c786cd6e5393046492347652347baf07ba30331f030bd1"
+      sha256 "c3528bbd74354ed76d45e483f065b6f40aaf7229ed5ba20827ab02c4c0a8b518"
     end
   end
 
